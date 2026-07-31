@@ -1,0 +1,5 @@
+supplier_id,supplier_name,country,standard_lead_time_days
+S001,Northstar Components,China,10
+S002,Pacific Office Supply,Vietnam,14
+S003,Metro Furniture Works,Malaysia,21
+S004,Vertex Accessories,Thailand,12

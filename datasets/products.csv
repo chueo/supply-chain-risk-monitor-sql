@@ -1,0 +1,9 @@
+product_id,sku,product_name,category,unit_price,unit_cost
+P001,SKU-LAP-13,Laptop 13 inch,Electronics,950,650
+P002,SKU-MON-27,Monitor 27 inch,Electronics,260,170
+P003,SKU-KBD-BT,Bluetooth Keyboard,Accessories,45,22
+P004,SKU-MSE-WL,Wireless Mouse,Accessories,28,12
+P005,SKU-CHR-USBC,USB-C Charger,Accessories,32,15
+P006,SKU-DSK-STD,Standing Desk,Furniture,420,260
+P007,SKU-CHR-ERG,Ergonomic Chair,Furniture,310,190
+P008,SKU-HUB-8IN1,8-in-1 USB Hub,Accessories,58,28
